@@ -25,3 +25,8 @@ There's probably a way to eliminate the excess curve for Gone rooms, but what th
 In order to get a bit of variety, the generator randomly causes 0-3 of the rooms to become 'gone' rooms, having a position but no size.  Passages still connect into and out of 'gone' rooms, to the position itself instead of to adjacent row or column, and without a door.
 
 In addition to creating long interesting corridors it guarantees connectivity.
+
+## Level Numbering
+Fun fact: you never actually go _up_ in the dungeon.  It's always _down_: the level number always increases.  After you've reached AMULETLEVEL things change : monsters get additional bennies, including HASTE beyond level 29.
+
+I'm not sure if stairs go up or what.  It looks like the C sources use the percentile character for stairs.  Bizarre.
