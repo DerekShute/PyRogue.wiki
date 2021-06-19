@@ -5,3 +5,5 @@ Welcome to the PyRogue wiki!
 [Monsters](monsters)
 
 [Player Input](player-input)
+
+[The Display](display)
