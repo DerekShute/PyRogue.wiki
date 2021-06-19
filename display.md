@@ -1,0 +1,9 @@
+The display is a bit of a challenge because you either need to carry around a global 'engine' that everyone dips into, or you need to connect 'engine' to every-darn-thing.  I hate both those options so am experimenting (poorly) with a third option.
+
+The concept, and this is embryonic, is that the Display is actually the Player's view into the world, the Game Map, and so forth.  So the Display reflects what the player needs to see, and information relevant to the person at the keyboard.  So the Display is hooked to Player for PlayerInputHandlers and for the MessageBuffer and, maybe eventually, field of view considerations.
+
+So Player exposes an add_msg() method to communicate an event or whatnot, and it is up to Player.add_msg if the event is visible or relevant to the Player.  The logical conclusion to this is that the message becomes some kind of WorldEvent that is broadcast to all Entities/Monsters/Player on the map and it is up to each to figure out what this means.  Perhaps it has the possibility of waking a sleeping Monster.
+
+A side effect of the way that GameMap -> Display relate is that GameMap uses the exposed .rgb array in order to lay down the map tiles and so forth.  This means that the map coordinates are 1:1 with display coordinates based on how slices are used.  This is inconvenient and meant that the status line moved from the top of the display to the bottom, outside the map.  It isn't a big deal except that there are dreams of having a map larger than the display and I need to figure out a good way of transforming/replacing the incoming array slice and turning the raw .rgb reference into a method call to hide the display implementation.
+
+Eventually, I'll need to figure out sub-menus for inventory and queries.
