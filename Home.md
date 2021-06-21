@@ -1,5 +1,7 @@
 Welcome to the PyRogue wiki!
 
+[Combat](combat)
+
 [Level Design](level-design)
 
 [Monsters](monsters)
