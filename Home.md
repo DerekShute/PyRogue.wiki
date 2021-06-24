@@ -10,4 +10,4 @@ Welcome to the PyRogue wiki!
 
 [The Display](display)
 
-[Build Weirdnesses](build-wierdnesses)
+[Build Weirdnesses](build-beirdnesses)
