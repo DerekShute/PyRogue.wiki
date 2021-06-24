@@ -9,3 +9,5 @@ Welcome to the PyRogue wiki!
 [Player Input](player-input)
 
 [The Display](display)
+
+[Build Weirdnesses](build-wierdnesses)
