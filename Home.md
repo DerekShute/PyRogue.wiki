@@ -13,3 +13,6 @@ Welcome to the PyRogue wiki!
 [Build Weirdnesses](build-weirdnesses)
 
 [It Really Grinds My Gears](gear-grinding)
+
+[Items](items)
+ * [Food](food)
