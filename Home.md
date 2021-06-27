@@ -11,3 +11,5 @@ Welcome to the PyRogue wiki!
 [The Display](display)
 
 [Build Weirdnesses](build-weirdnesses)
+
+[It Really Grinds My Gears](gear-grinding)
